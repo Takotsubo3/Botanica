@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Elms+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+//seperate mixins in different files 
+
+
+//Désolé pour le HTML tout moche. Mon prettier est cassé a cause de PHP :(
+
+// colours & gradients
+$primary-color: rgba(12, 53, 35, 1);
+$gradient: linear-gradient(90deg,rgba(34, 89, 50, 1) 0%, rgba(12, 53, 35, 1) 50%, rgba(34, 89, 50, 1) 100%);
+$font-1: rgb(251, 240, 224);
+$font-active: rgb(211, 202, 187);
+$buttons: #e65e3f;
+$orange-active:#c8543a;
+$secondary-color:#dddddb;
+$product-active:#a6fa7b;
+$like-btn-bg: #cdf7ab;
+git 
+// sizes
+$mobile:776px;
+$font-size-mobile:20px;
+  
+@mixin font-1{
+font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+
+@mixin font-2{
+   font-family: "Elms Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+@mixin menu{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap:20px;
+}
+
+@mixin space{
+  margin:20px;
+}
+
+@mixin button{
+    background-color: $buttons;
+    padding: 10px;
+    width: fit-content;
+    border-radius: 25px;
+    color:$font-1;
+}
+
+@mixin read-more-btn{
+  @include button;
+  @include font-2;
+  color: $font-1;
+  font-size: 20px;
+}
